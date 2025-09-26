@@ -1,0 +1,6 @@
+# pack-refs with: peeled fully-peeled sorted 
+83c3240fe2e5b5181bbc960684cf2564639033b0 refs/remotes/origin/code-refactor
+5befea36fad46381ca6fd8c8067bf7a94db5bb59 refs/remotes/origin/master
+ea09bb84409afbf22ea074664ca8af1d619159d3 refs/remotes/origin/react-crud-axios
+1b40069d6127308ce0e9d7efca67926c0f5323da refs/remotes/origin/react-router-tutorial
+e2590582612d8de7230490a467160953fc2d91cc refs/remotes/origin/search-bar
